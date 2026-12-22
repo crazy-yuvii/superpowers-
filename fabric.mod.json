@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "superpowerssmp",
+  "version": "${version}",
+  "name": "Superpowers SMP",
+  "description": "Stackable tiered superpowers with cinematic 3rd-person orb awakening animations, cross-power combos, and SMP storytelling tools for Minecraft 26.3.",
+  "authors": [
+    "Superpowers SMP"
+  ],
+  "license": "MIT",
+  "icon": "assets/superpowerssmp/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.draco.superpowers.SuperpowersMod"
+    ],
+    "client": [
+      "com.draco.superpowers.client.SuperpowersClient"
+    ]
+  },
+  "mixins": [
+    "superpowerssmp.mixins.json",
+    {
+      "config": "superpowerssmp.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": ">=${fabric_api_version}"
+  },
+  "recommends": {
+    "player_animation_library": ">=1.2.10"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EAE",
+    "ANA",
+    "EAE"
+  ],
+  "key": {
+    "E": "minecraft:ender_eye",
+    "A": "minecraft:amethyst_shard",
+    "N": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "superpowerssmp:telekinesis_orb",
+    "count": 1
+  }
+}

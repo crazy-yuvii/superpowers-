@@ -1,0 +1,16 @@
+{
+  "item.superpowerssmp.flight_orb": "Super Flight Orb",
+  "item.superpowerssmp.speed_orb": "Super Speed Orb",
+  "item.superpowerssmp.telekinesis_orb": "Telekinesis Orb",
+  "item.superpowerssmp.elemental_orb": "Fire & Lightning Orb",
+  "item.superpowerssmp.strength_orb": "Super Strength Orb",
+  "item.superpowerssmp.phasing_orb": "Invisibility & Phasing Orb",
+  "item.superpowerssmp.power_extractor": "Power Extractor",
+  "item.superpowerssmp.nullifier_bomb": "Nullifier Pulse Bomb",
+  "item.superpowerssmp.power_tracker": "Power Tracker Compass",
+  "key.category.superpowerssmp.main": "Superpowers SMP",
+  "key.superpowerssmp.primary": "Use Active Power (Primary)",
+  "key.superpowerssmp.secondary": "Use Active Power (Secondary / Toggle)",
+  "key.superpowerssmp.cycle": "Cycle Stacked Powers",
+  "key.superpowerssmp.toggle_hud": "Toggle Power HUD (Cinematic Mode)"
+}

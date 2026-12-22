@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FNF",
+    "NSN",
+    "FNF"
+  ],
+  "key": {
+    "F": "minecraft:feather",
+    "N": "minecraft:wind_charge",
+    "S": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "superpowerssmp:flight_orb",
+    "count": 1
+  }
+}

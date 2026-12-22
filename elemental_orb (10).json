@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BCB",
+    "CNC",
+    "BCB"
+  ],
+  "key": {
+    "B": "minecraft:blaze_rod",
+    "C": "minecraft:copper_block",
+    "N": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "superpowerssmp:elemental_orb",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PEP",
+    "ENE",
+    "PEP"
+  ],
+  "key": {
+    "P": "minecraft:phantom_membrane",
+    "E": "minecraft:ender_pearl",
+    "N": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "superpowerssmp:phasing_orb",
+    "count": 1
+  }
+}

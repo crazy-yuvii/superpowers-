@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ORO",
+    "RSR",
+    "ORO"
+  ],
+  "key": {
+    "O": "minecraft:obsidian",
+    "R": "minecraft:redstone",
+    "S": "minecraft:echo_shard"
+  },
+  "result": {
+    "id": "superpowerssmp:nullifier_bomb",
+    "count": 1
+  }
+}

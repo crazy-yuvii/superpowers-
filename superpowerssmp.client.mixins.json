@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.draco.superpowers.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "HumanoidArmorLayerMixin",
+    "ItemInHandLayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

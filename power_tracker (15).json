@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " E ",
+    "ECE",
+    " A "
+  ],
+  "key": {
+    "E": "minecraft:ender_eye",
+    "C": "minecraft:compass",
+    "A": "minecraft:amethyst_shard"
+  },
+  "result": {
+    "id": "superpowerssmp:power_tracker",
+    "count": 1
+  }
+}

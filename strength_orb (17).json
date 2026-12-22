@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OBO",
+    "BNB",
+    "OBO"
+  ],
+  "key": {
+    "O": "minecraft:obsidian",
+    "B": "minecraft:iron_block",
+    "N": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "superpowerssmp:strength_orb",
+    "count": 1
+  }
+}
